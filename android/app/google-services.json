@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "843942851039",
+    "project_id": "deeplinks-4f09e",
+    "storage_bucket": "deeplinks-4f09e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:843942851039:android:079b72cb1fcf93f0bc546a",
+        "android_client_info": {
+          "package_name": "com.example.voip_call"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsAm0KaZllRmIi4P_G-TiGypRcxsxrRmE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
