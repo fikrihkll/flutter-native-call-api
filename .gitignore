@@ -1,3 +1,6 @@
+# FCM backend service-account credentials (secret — never commit)
+fcm-backend/firebase-admin.json
+
 # Miscellaneous
 *.class
 *.log
